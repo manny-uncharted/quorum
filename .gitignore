@@ -1,6 +1,4 @@
 # --- secrets / env ---------------------------------------------------------
-.env
-.env.*
 !.env.example
 
 # --- dependencies ----------------------------------------------------------
@@ -28,7 +26,6 @@ move/**/build/
 # --- editors / OS ----------------------------------------------------------
 .DS_Store
 .idea/
-.vscode/
 *.swp
 Thumbs.db
 VIDEO.md
@@ -36,3 +33,4 @@ SUBMISSION.md
 DEMO_SCRIPT.md
 .veridex/
 web/
+config.bat
